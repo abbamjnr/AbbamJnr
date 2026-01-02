@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I’m Oheneba Abbam Jnr 👋
 
-<!--
-**abbamjnr/AbbamJnr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Cybersecurity & Computer Science student with a strong interest in Web3, Blockchain, and open technologies.
 
-Here are some ideas to get you started:
+🌱 I’m currently learning and building in:
+- Cybersecurity
+- Web3 & Blockchain
+- Linux & Open Source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 This GitHub is where I’ll share my projects, learning journey, and experiments as I grow into a globally relevant tech professional.
+
+🌍 From Africa to the world — one step at a time.
+
+📫 Feel free to connect with me here or follow my progress across social handles.
